@@ -365,3 +365,5 @@ The code is released under the [MIT License](LICENSE). The datasets keep the lic
 ## Acknowledgments
 
 We thank the authors of the contrastive decoding methods compared here for describing them in detail, and the creators of NQ-Swap, FaithEval, SQuAD and HotpotQA for releasing their data. Decoding builds on Hugging Face Transformers, and the tasks load through Hugging Face Datasets.
+
+This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP, AI Computing Support Project for R&D) grant funded by the Korea government (MSIT) (High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale).
